@@ -1,0 +1,19 @@
+{
+  "volume": 20,
+  "boost": 2,
+  "soundFiles": {},
+  "events": {
+    "completion": true,
+    "failure": true,
+    "approval": true,
+    "input": true
+  },
+  "subagentCompletions": false,
+  "stickyRequests": true,
+  "reminders": {
+    "enabled": true,
+    "intervalSeconds": 60,
+    "max": 10
+  },
+  "pollMs": 1500
+}

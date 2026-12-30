@@ -1,0 +1,5 @@
+.agent/
+.claude-continuity/
+cache/
+logs/
+start-hidden.vbs
